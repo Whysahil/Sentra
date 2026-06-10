@@ -1,0 +1,6 @@
+{
+  "name": "FraudShield AI API",
+  "description": "Enterprise-grade Cybersecurity API for Mobile Threat Defense and Scam Detection. Serves as the robust backend for the FraudShield Flutter ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
